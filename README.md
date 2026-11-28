@@ -59,4 +59,4 @@ info@staysweet.dev
 
 ## Project knowledge and work
 
-North Production is the source of truth for current work, decisions and verification evidence: **Stjärnjakten (STJ)**, the StaySweet workspace (Project ID `ede96f47-e12c-4253-9a87-1448f6ad7993`). Read its Project context and [AGENTS.md](AGENTS.md) before starting. Keep repository usage and technical operations here; product requirements, decisions, plans, status and evidence belong in North.
+Work records are files in `.floe/` in the primary repository `stay-sweet/stjarnjakten-apple` ([`.floe/`](https://github.com/stay-sweet/stjarnjakten-apple/tree/main/.floe); `STJ`; North was retired on 28 November 2026). Record work for this repository there. Keep repository usage and technical operations here; product requirements, decisions, plans, status and evidence belong in `.floe/` there. Read [AGENTS.md](AGENTS.md) before starting.
